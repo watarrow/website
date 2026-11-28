@@ -199,12 +199,8 @@ const Team = ({ content }) => {
                   <span className="yellow">Autonomy & Avionics Lead</span>
                 </p>
                 <p>
-                  Lesley Lang{" "}
-                  <span className="yellow">Structures Co-Lead</span>
-                </p>
-                <p>
                   Daria Tsybukova{" "}
-                  <span className="yellow">Structures Co-Lead</span>
+                  <span className="yellow">Structures Lead</span>
                 </p>
                 <p>
                   Victor Radu <span className="yellow">Flight Test Lead</span>
